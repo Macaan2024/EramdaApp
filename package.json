@@ -34,6 +34,7 @@
         "clsx": "^2.1.1",
         "concurrently": "^9.0.1",
         "globals": "^15.14.0",
+        "install": "^0.13.0",
         "laravel-echo": "^2.2.6",
         "laravel-vite-plugin": "^2.0",
         "pusher-js": "^8.4.0",
