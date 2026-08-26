@@ -17,7 +17,7 @@ return new class extends Migration
             $table->foreignId('agency_id')->constrained('agencies')->onUpdate('cascade')->onDelete('cascade');
             $table->foreignId('emergency_room_bed_id')->constrained('emergency_room_beds')->onUpdate('cascade')->onDelete('cascade');
             $table->foreignId('user_id')->constrained('users')->onUpdate('cascade')->onDelete('cascade');
-            $table->strig('request_status');
+            $table->string('request_status');
             $table->timestamps();
         });
     }
